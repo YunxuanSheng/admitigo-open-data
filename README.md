@@ -8,11 +8,19 @@
 
 Admitigo keeps school research, profile details, essays, and deadlines in one place, and its Chrome extension helps fill repetitive application forms while the applicant stays in control of submission.
 
-[Visit the product](https://www.admitigo.com/) · [About the builder](https://github.com/YunxuanSheng) · [Guided visual demo](DEMO.md) · [Engineering note](ENGINEERING.md)
+[Visit the product](https://www.admitigo.com/) · [Open data](data/README.md) · [About the builder](https://github.com/YunxuanSheng) · [Guided visual demo](DEMO.md) · [Engineering note](ENGINEERING.md)
 
 > **中文简介：** Admitigo 是一个面向留学申请的 AI 辅助工作台，把选校调研、个人背景、文书和截止日期放在一起；配套 Chrome 插件可识别网申页面字段、建议匹配信息，由申请人确认后填写，提交始终由本人完成。本仓库为产品案例文档，应用源码不公开。
 
 If this case study is useful to you, a star helps others find it.
+
+## Open data
+
+A link-checked sample of **1,146 graduate programs from 44 institutions** (US, UK, Canada, Australia, New Zealand, Hong Kong, Singapore), each pointing to the institution's own program page. Free to download and reuse under CC BY 4.0.
+
+[**Browse the dataset →**](data/README.md) · [CSV](data/admitigo-programs-sample.csv) · [JSON](data/admitigo-programs-sample.json)
+
+This is a sample, not the full database, and contains no rankings, admission statistics, or tuition. 开放数据：留学研究生项目子集，可下载，附学校官网链接。
 
 ## Screenshots and walkthrough
 
