@@ -1,12 +1,20 @@
 # Admitigo
 
-**Application form assistant and study-abroad workspace · Product case study**
+**AI-assisted study-abroad application workspace and Chrome extension · Product case study**
 
-[Visit the product](https://www.admitigo.com/) · [About the builder](https://github.com/YunxuanSheng)
+[![Website](https://img.shields.io/badge/Website-admitigo.com-blue)](https://www.admitigo.com/)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Install-green?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/admitigo-application-assi/dpbgghbehofagmncaclgaboebdcogioj)
+[![Built with](https://img.shields.io/badge/Built%20with-Next.js%20%C2%B7%20TypeScript%20%C2%B7%20Prisma-black)](ENGINEERING.md)
+
+Admitigo keeps school research, profile details, essays, and deadlines in one place, and its Chrome extension helps fill repetitive application forms while the applicant stays in control of submission.
+
+[Visit the product](https://www.admitigo.com/) · [About the builder](https://github.com/YunxuanSheng) · [Guided visual demo](DEMO.md) · [Engineering note](ENGINEERING.md)
+
+> **中文简介：** Admitigo 是一个面向留学申请的 AI 辅助工作台，把选校调研、个人背景、文书和截止日期放在一起；配套 Chrome 插件可识别网申页面字段、建议匹配信息，由申请人确认后填写，提交始终由本人完成。本仓库为产品案例文档，应用源码不公开。
+
+If this case study is useful to you, a star helps others find it.
 
 ## Screenshots and walkthrough
-
-[**View the guided visual demo →**](DEMO.md) · [Engineering design note](ENGINEERING.md)
 
 ![Product interface](assets/admitigo-home.jpg)
 
