@@ -1,0 +1,243 @@
+school_id,school,country,website,programs_listed,degree_levels,field_topics
+adelaide-university,Adelaide University,Australia,https://adelaide.edu.au/,2,master;phd,1
+curtin-university,Curtin University,Australia,https://curtin.edu.au/,2,master,2
+monash-university,Monash University,Australia,https://monash.edu/,5,master,3
+the-university-of-melbourne,The University of Melbourne,Australia,https://unimelb.edu.au/,3,master;phd,0
+the-university-of-newcastle,The University of Newcastle,Australia,https://ncl.ac.uk/,3,master,1
+the-university-of-queensland,The University of Queensland,Australia,https://uq.edu.au/,7,master;phd,0
+the-university-of-sydney,The University of Sydney,Australia,https://sydney.edu.au/,2,master,1
+the-university-of-western-australia,The University of Western Australia,Australia,https://uwa.edu.au/,91,master;phd,10
+ghent-university,Ghent University,Belgium,https://ugent.be/,1,master,1
+ku-leuven,KU Leuven,Belgium,https://kuleuven.be/,1,master,1
+carleton-university,Carleton University,Canada,https://carleton.ca/,1,master,1
+dalhousie-university,Dalhousie University,Canada,https://dal.ca/,1,master,1
+mcgill-university,McGill University,Canada,https://mcgill.ca/,4,master;phd,2
+mcmaster-university,McMaster University,Canada,https://mcmaster.ca/,4,master;mba;phd,2
+memorial-university-of-newfoundland,Memorial University of Newfoundland,Canada,https://mun.ca/,1,phd,1
+simon-fraser-university,Simon Fraser University,Canada,https://sfu.ca/,4,master,3
+university-of-alberta,University of Alberta,Canada,https://ualberta.ca/,6,master;phd,3
+university-of-british-columbia,University of British Columbia,Canada,https://ubc.ca/,100,master;mba;phd,18
+university-of-calgary,University of Calgary,Canada,https://ucalgary.ca/,2,master,1
+university-of-ottawa,University of Ottawa,Canada,https://uottawa.ca/,4,master;phd,1
+university-of-saskatchewan,University of Saskatchewan,Canada,https://usask.ca/,1,master,1
+university-of-toronto,University of Toronto,Canada,https://utoronto.ca/,16,master;mba;phd,6
+university-of-waterloo,University of Waterloo,Canada,https://uwaterloo.ca/,224,master;phd,14
+western-university,Western University,Canada,https://uwo.ca/,116,master;mba;phd,10
+york-university,York University,Canada,https://york.ac.uk/,4,master,2
+technical-university-of-munich,Technical University of Munich,Germany,https://tum.de/,1,master,1
+city-university-of-hong-kong,City University of Hong Kong,"Hong Kong SAR, China",https://cityu.edu.hk/,39,master;phd,12
+hong-kong-baptist-university,Hong Kong Baptist University,"Hong Kong SAR, China",https://hkbu.edu.hk/,16,master,5
+the-chinese-university-of-hong-kong,The Chinese University of Hong Kong,"Hong Kong SAR, China",https://cuhk.edu.hk/,48,master,12
+the-education-university-of-hong-kong,The Education University of Hong Kong,"Hong Kong SAR, China",https://eduhk.hk/,1,master,1
+the-hong-kong-polytechnic-university,The Hong Kong Polytechnic University,"Hong Kong SAR, China",https://polyu.edu.hk/,24,master,7
+the-hong-kong-university-of-science-and-technology,The Hong Kong University of Science and Technology,"Hong Kong SAR, China",https://hkust.edu.hk/,39,master,12
+the-university-of-hong-kong,The University of Hong Kong,"Hong Kong SAR, China",https://hku.hk/,59,master;phd,15
+the-university-of-tokyo,The University of Tokyo,Japan,https://ac.jp/,1,phd,0
+university-of-macau,University of Macau,"Macao SAR, China",https://edu.mo/,3,master,1
+delft-university-of-technology,Delft University of Technology,Netherlands,https://tudelftroboticsinstitute.nl/,1,master,1
+leiden-university,Leiden University,Netherlands,https://universiteitleiden.nl/,1,master,0
+university-of-groningen,University of Groningen,Netherlands,https://rug.nl/,1,master,1
+the-university-of-auckland,The University of Auckland,New Zealand,https://auckland.ac.nz/,102,master;phd,9
+university-of-otago,University of Otago,New Zealand,https://otago.ac.nz/,4,master;mba;phd,1
+nanyang-technological-university-singapore,"Nanyang Technological University, Singapore",Singapore,https://ntu.edu.sg/,39,master;phd,9
+national-university-of-singapore,National University of Singapore,Singapore,https://nus.edu.sg/,73,master;phd,17
+singapore-management-university,Singapore Management University,Singapore,https://smu.edu.sg/,3,master,2
+kth-royal-institute-of-technology,KTH Royal Institute of Technology,Sweden,https://kth.se/,2,master,1
+stockholm-university,Stockholm University,Sweden,https://su.se/,1,master,1
+eth-zurich,ETH Zurich,Switzerland,https://bath.ac.uk/,1,master,0
+university-of-zurich,University of Zurich,Switzerland,https://uzh.ch/,1,master,0
+cardiff-university,Cardiff University,United Kingdom,https://cardiff.ac.uk/,28,master;phd,5
+durham-university,Durham University,United Kingdom,https://dur.ac.uk/,60,master;phd,12
+goldsmiths-university-of-london,"Goldsmiths, University of London",United Kingdom,https://gold.ac.uk/,10,master,2
+imperial-college-london,Imperial College London,United Kingdom,https://imperial.ac.uk/,72,master;phd,12
+king-s-college-london,King's College London,United Kingdom,https://kcl.ac.uk/,75,master;phd,12
+lancaster-university,Lancaster University,United Kingdom,https://lancaster.ac.uk/,143,master;mba;phd,18
+london-school-of-economics-and-political-science,London School of Economics and Political Science,United Kingdom,https://lse.ac.uk/,117,master,10
+loughborough-university,Loughborough University,United Kingdom,https://lboro.ac.uk/,4,master,1
+newcastle-university,Newcastle University,United Kingdom,https://ncl.ac.uk/,243,master;mba;phd,14
+queen-mary-university-of-london,Queen Mary University of London,United Kingdom,https://qmul.ac.uk/,41,master;phd,7
+queen-s-university-belfast,Queen's University Belfast,United Kingdom,https://qub.ac.uk/,119,master;mba,10
+soas-university-of-london,SOAS University of London,United Kingdom,https://soas.ac.uk/,7,master,0
+the-university-of-manchester,The University of Manchester,United Kingdom,https://manchester.ac.uk/,360,master;phd,27
+the-university-of-nottingham,The University of Nottingham,United Kingdom,https://nottingham.ac.uk/,55,master;phd,14
+the-university-of-sheffield,The University of Sheffield,United Kingdom,https://sheffield.ac.uk/,55,master;mba;phd,11
+the-university-of-warwick,The University of Warwick,United Kingdom,https://warwick.ac.uk/,189,master;mba;phd,19
+university-college-london,University College London,United Kingdom,https://ucl.ac.uk/,214,master;phd,14
+university-of-bath,University of Bath,United Kingdom,https://bath.ac.uk/,8,master;phd,3
+university-of-birmingham,University of Birmingham,United Kingdom,https://birmingham.ac.uk/,108,master,16
+university-of-bristol,University of Bristol,United Kingdom,https://bristol.ac.uk/,91,master;phd,17
+university-of-cambridge,University of Cambridge,United Kingdom,https://cam.ac.uk/,73,master;phd,12
+university-of-edinburgh,University of Edinburgh,United Kingdom,https://ed.ac.uk/,311,master;mba;phd,26
+university-of-essex,University of Essex,United Kingdom,https://essex.ac.uk/,11,master;phd,1
+university-of-exeter,University of Exeter,United Kingdom,https://exeter.ac.uk/,158,master;mba;phd,15
+university-of-glasgow,University of Glasgow,United Kingdom,https://gla.ac.uk/,294,master;mba;phd,24
+university-of-leeds,University of Leeds,United Kingdom,https://leeds.ac.uk/,78,master,13
+university-of-leicester,University of Leicester,United Kingdom,https://lancaster.ac.uk/,10,master,2
+university-of-liverpool,University of Liverpool,United Kingdom,https://liverpool.ac.uk/,12,master;mba;phd,2
+university-of-oxford,University of Oxford,United Kingdom,https://ox.ac.uk/,105,bachelor;master;phd,12
+university-of-southampton,University of Southampton,United Kingdom,https://soton.ac.uk/,89,master;phd,15
+university-of-st-andrews,University of St Andrews,United Kingdom,https://st-andrews.ac.uk/,24,master;phd,6
+university-of-sussex,University of Sussex,United Kingdom,https://sussex.ac.uk/,10,master;phd,3
+university-of-york,University of York,United Kingdom,https://york.ac.uk/,37,master;phd,8
+american-university,American University,United States,https://american.edu/,49,bachelor;master;phd,9
+arizona-state-university,Arizona State University,United States,https://asu.edu/,29,master;phd,7
+arizona-state-university-tempe,Arizona State University-Tempe,United States,https://asu.edu/,2,master;phd,1
+auburn-university,Auburn University,United States,https://auburn.edu/,17,master;phd,4
+baylor-university,Baylor University,United States,https://baylor.edu/,22,master;phd,6
+binghamton-university-suny,Binghamton University SUNY,United States,https://binghamton.edu/,36,master;phd,8
+boston-college,Boston College,United States,https://bc.edu/,30,master;phd,8
+boston-university,Boston University,United States,https://bu.edu/,123,master;mba;phd,18
+brandeis-university,Brandeis University,United States,https://brandeis.edu/,46,master;mba;phd,8
+brigham-young-university,Brigham Young University,United States,https://byu.edu/,5,master,3
+brown-university,Brown University,United States,https://brown.edu/,99,master;mba;phd,37
+cuny-city-college,CUNY-City College,United States,https://cuny.edu/,1,master,1
+california-institute-of-technology,California Institute of Technology,United States,https://caltech.edu/,29,master;phd,7
+california-state-university-long-beach,California State University-Long Beach,United States,https://csulb.edu/,1,master,0
+carnegie-mellon-university,Carnegie Mellon University,United States,https://cmu.edu/,106,master;phd,16
+case-western-reserve-university,Case Western Reserve University,United States,https://case.edu/,64,master;phd,12
+clark-university,Clark University,United States,https://clarku.edu/,5,master;phd,2
+clarkson-university,Clarkson University,United States,https://clarkson.edu/,2,master,2
+clemson-university,Clemson University,United States,https://clemson.edu/,30,master;phd,9
+college-of-william-and-mary,College of William and Mary,United States,https://wm.edu/,1,phd,0
+colorado-school-of-mines,Colorado School of Mines,United States,https://mines.edu/,98,master;phd,13
+colorado-state-university,Colorado State University,United States,https://colostate.edu/,12,master;phd,5
+columbia-university,Columbia University,United States,https://columbia.edu/,166,master;phd,19
+cornell-university,Cornell University,United States,https://cornell.edu/,76,master;phd,16
+dartmouth-college,Dartmouth College,United States,https://dartmouth.edu/,24,master;phd,8
+drexel-university,Drexel University,United States,https://drexel.edu/,152,master;mba;phd,26
+duke-university,Duke University,United States,https://duke.edu/,80,master;mba;phd,15
+elon-university,Elon University,United States,https://elon.edu/,2,master,1
+emory-university,Emory University,United States,https://emory.edu/,21,bachelor;master;phd,8
+florida-international-university,Florida International University,United States,https://fiu.edu/,83,master;mba;phd,10
+florida-state-university,Florida State University,United States,https://fsu.edu/,68,master;phd,15
+fordham-university,Fordham University,United States,https://fordham.edu/,30,master;phd,8
+george-mason-university,George Mason University,United States,https://gmu.edu/,3,master;phd,1
+george-washington-university,George Washington University,United States,https://gwu.edu/,132,master;mba;phd,25
+georgetown-university,Georgetown University,United States,https://georgetown.edu/,117,master;mba;phd,19
+georgia-institute-of-technology,Georgia Institute of Technology,United States,https://gatech.edu/,69,master;mba;phd,15
+georgia-state-university,Georgia State University,United States,https://gsu.edu/,1,phd,0
+gonzaga-university,Gonzaga University,United States,https://gonzaga.edu/,1,master,0
+harvard-university,Harvard University,United States,https://harvard.edu/,69,master;mba;phd,14
+howard-university,Howard University,United States,https://howard.edu/,11,master;phd,3
+illinois-institute-of-technology,Illinois Institute of Technology,United States,https://iit.edu/,21,master;phd,6
+indiana-university-bloomington,Indiana University Bloomington,United States,https://indiana.edu/,50,master;phd,9
+iowa-state-university,Iowa State University,United States,https://iastate.edu/,15,master;phd,5
+johns-hopkins-university,Johns Hopkins University,United States,https://jhu.edu/,85,master;mba;phd,15
+kansas-state-university,Kansas State University,United States,https://k-state.edu/,2,master;phd,1
+lehigh-university,Lehigh University,United States,https://lehigh.edu/,107,master;mba;phd,22
+louisiana-state-university,Louisiana State University,United States,https://lsu.edu/,1,master,1
+loyola-marymount-university,Loyola Marymount University,United States,https://lmu.edu/,4,master,0
+loyola-university-chicago,Loyola University Chicago,United States,https://luc.edu/,7,master;phd,1
+marquette-university,Marquette University,United States,https://marquette.edu/,13,master;phd,4
+massachusetts-institute-of-technology,Massachusetts Institute of Technology,United States,https://mit.edu/,54,master;mba;phd,16
+michigan-state-university,Michigan State University,United States,https://msu.edu/,294,master;mba;phd,23
+michigan-technological-university,Michigan Technological University,United States,https://mtu.edu/,5,master;phd,3
+new-jersey-institute-of-technology,New Jersey Institute of Technology,United States,https://njit.edu/,32,master;phd,7
+new-york-university,New York University,United States,https://nyu.edu/,142,bachelor;master;phd,18
+north-carolina-state-university,North Carolina State University,United States,https://ncsu.edu/,53,master;phd,12
+northeastern-university,Northeastern University,United States,https://northeastern.edu/,99,master;phd,16
+northwestern-university,Northwestern University,United States,https://northwestern.edu/,89,master;phd,16
+ohio-state-university,Ohio State University,United States,https://osu.edu/,249,bachelor;master;mba;phd,15
+ohio-state-university-columbus,Ohio State University-Columbus,United States,https://osu.edu/,54,master;phd,11
+oklahoma-state-university,Oklahoma State University,United States,https://okstate.edu/,1,master,1
+oregon-state-university,Oregon State University,United States,https://oregonstate.edu/,13,master;phd,5
+pennsylvania-state-university,Pennsylvania State University,United States,https://psu.edu/,131,bachelor;master;phd,6
+pennsylvania-state-university-university-park,Pennsylvania State University-University Park,United States,https://psu.edu/,83,master;phd,17
+pepperdine-university,Pepperdine University,United States,https://pepperdine.edu/,19,master;mba,6
+pratt-institute,Pratt Institute,United States,https://pratt.edu/,4,master,0
+princeton-university,Princeton University,United States,https://princeton.edu/,42,master;phd,10
+purdue-university,Purdue University,United States,https://purdue.edu/,6,master;phd,2
+rensselaer-polytechnic-institute,Rensselaer Polytechnic Institute,United States,https://rpi.edu/,44,master;phd,14
+rice-university,Rice University,United States,https://rice.edu/,44,master;phd,12
+rochester-institute-of-technology,Rochester Institute of Technology,United States,https://rit.edu/,94,master;mba;phd,17
+rutgers-university-newark,Rutgers University - Newark,United States,https://rutgers.edu/,1,master,0
+rutgers-university-new-brunswick,Rutgers University – New Brunswick,United States,https://rutgers.edu/,53,master;phd,14
+rutgers-university-camden,Rutgers University-Camden,United States,https://rutgers.edu/,2,phd,1
+saint-louis-university,Saint Louis University,United States,https://slu.edu/,1,master,1
+san-diego-state-university,San Diego State University,United States,https://sdsu.edu/,3,master,1
+santa-clara-university,Santa Clara University,United States,https://scu.edu/,14,master,6
+southern-methodist-university,Southern Methodist University,United States,https://smu.edu/,31,master;phd,7
+stanford-university,Stanford University,United States,https://stanford.edu/,79,master;phd,16
+stevens-institute-of-technology,Stevens Institute of Technology,United States,https://stevens.edu/,34,master;mba;phd,10
+stony-brook-university,Stony Brook University,United States,https://stonybrook.edu/,21,master;phd,6
+syracuse-university,Syracuse University,United States,https://syr.edu/,58,master;phd,12
+temple-university,Temple University,United States,https://temple.edu/,11,master;phd,5
+texas-a-m-university,Texas A&M University,United States,https://tamu.edu/,235,master;mba;phd,14
+texas-a-m-university-college-station,Texas A&M University-College Station,United States,https://tamu.edu/,42,master;phd,9
+texas-christian-university,Texas Christian University,United States,https://tcu.edu/,7,master;phd,2
+texas-tech-university,Texas Tech University,United States,https://ttu.edu/,1,master,1
+the-university-of-georgia,The University of Georgia,United States,https://uga.edu/,83,master;phd,16
+thomas-jefferson-university,Thomas Jefferson University,United States,https://jefferson.edu/,1,phd,0
+tufts-university,Tufts University,United States,https://tufts.edu/,58,master;phd,12
+tulane-university,Tulane University,United States,https://tulane.edu/,34,master;phd,9
+university-at-buffalo-suny,University at Buffalo SUNY,United States,https://buffalo.edu/,60,master;phd,12
+university-of-alabama,University of Alabama,United States,https://ua.edu/,4,master;phd,2
+university-of-alabama-birmingham,"University of Alabama, Birmingham",United States,https://uab.edu/,2,master,1
+university-of-arizona,University of Arizona,United States,https://arizona.edu/,33,master;phd,8
+university-of-arkansas-fayetteville,University of Arkansas Fayetteville,United States,https://uark.edu/,1,master,1
+university-of-california-berkeley,"University of California, Berkeley",United States,https://berkeley.edu/,214,master;phd,23
+university-of-california-davis,"University of California, Davis",United States,https://ucdavis.edu/,50,master;phd,14
+university-of-california-irvine,"University of California, Irvine",United States,https://uci.edu/,56,bachelor;master;phd,15
+university-of-california-los-angeles,"University of California, Los Angeles",United States,https://ucla.edu/,118,bachelor;master;mba;phd,23
+university-of-california-riverside,"University of California, Riverside",United States,https://ucr.edu/,28,master;phd,11
+university-of-california-san-diego,"University of California, San Diego",United States,https://ucsd.edu/,65,master;phd,15
+university-of-california-santa-barbara,"University of California, Santa Barbara",United States,https://ucsb.edu/,46,master;phd,14
+university-of-california-santa-cruz,"University of California, Santa Cruz",United States,https://ucsc.edu/,27,master;phd,7
+university-of-california-merced,University of California-Merced,United States,https://rpi.edu/,7,master;phd,2
+university-of-central-florida,University of Central Florida,United States,https://ucf.edu/,8,master;phd,2
+university-of-chicago,University of Chicago,United States,https://uchicago.edu/,64,master;phd,15
+university-of-cincinnati,University of Cincinnati,United States,https://uc.edu/,6,master;phd,2
+university-of-colorado-boulder,University of Colorado Boulder,United States,https://colorado.edu/,27,master;phd,4
+university-of-connecticut,University of Connecticut,United States,https://uconn.edu/,59,master;phd,15
+university-of-delaware,University of Delaware,United States,https://udel.edu/,35,master;mba;phd,12
+university-of-denver,University of Denver,United States,https://du.edu/,10,master;phd,4
+university-of-florida,University of Florida,United States,https://ufl.edu/,65,master;phd,17
+university-of-houston,University of Houston,United States,https://uh.edu/,12,master;phd,3
+university-of-illinois-chicago,University of Illinois Chicago,United States,https://uic.edu/,21,master;phd,7
+university-of-illinois-at-urbana-champaign,University of Illinois at Urbana-Champaign,United States,https://illinois.edu/,3,phd,1
+university-of-illinois-urbana-champaign,University of Illinois-Urbana-Champaign,United States,https://illinois.edu/,218,master;mba;phd,10
+university-of-iowa,University of Iowa,United States,https://uiowa.edu/,44,master;phd,9
+university-of-kansas,University of Kansas,United States,https://ku.edu/,1,phd,0
+university-of-kentucky,University of Kentucky,United States,https://uky.edu/,7,master;phd,3
+university-of-louisville,University of Louisville,United States,https://louisville.edu/,2,master;phd,1
+university-of-maryland-baltimore-county,"University of Maryland, Baltimore County",United States,https://umbc.edu/,4,master;phd,2
+university-of-maryland-college-park,"University of Maryland, College Park",United States,https://umd.edu/,233,master;phd,25
+university-of-massachusetts-amherst,"University of Massachusetts, Amherst",United States,https://umass.edu/,51,master;phd,11
+university-of-miami,University of Miami,United States,https://miami.edu/,38,master;phd,14
+university-of-michigan-ann-arbor,University of Michigan-Ann Arbor,United States,https://umich.edu/,105,master;phd,17
+university-of-minnesota,University of Minnesota,United States,https://umn.edu/,71,master;mba;phd,17
+university-of-missouri-columbia,"University of Missouri, Columbia",United States,https://missouri.edu/,3,master;phd,1
+university-of-nebraska-lincoln,University of Nebraska - Lincoln,United States,https://unl.edu/,1,phd,1
+university-of-new-hampshire,University of New Hampshire,United States,https://unh.edu/,2,master;phd,2
+university-of-new-mexico,University of New Mexico,United States,https://unm.edu/,1,master,1
+university-of-notre-dame,University of Notre Dame,United States,https://nd.edu/,83,master;phd,21
+university-of-oregon,University of Oregon,United States,https://uoregon.edu/,14,master;phd,3
+university-of-pennsylvania,University of Pennsylvania,United States,https://upenn.edu/,246,master;mba;phd,26
+university-of-pittsburgh,University of Pittsburgh,United States,https://pitt.edu/,59,master;phd,13
+university-of-rochester,University of Rochester,United States,https://rochester.edu/,49,master;mba;phd,17
+university-of-san-diego,University of San Diego,United States,https://sandiego.edu/,2,master,1
+university-of-san-francisco,University of San Francisco,United States,https://usfca.edu/,1,master,1
+university-of-south-carolina,University of South Carolina,United States,https://sc.edu/,6,master;phd,3
+university-of-south-florida,University of South Florida,United States,https://usf.edu/,2,master,1
+university-of-southern-california,University of Southern California,United States,https://usc.edu/,537,master;mba;phd,28
+university-of-tennessee-knoxville,University of Tennessee-Knoxville,United States,https://utk.edu/,3,master;mba;phd,1
+university-of-texas-at-austin,University of Texas at Austin,United States,https://utexas.edu/,1,phd,0
+university-of-utah,University of Utah,United States,https://utah.edu/,21,master;phd,7
+university-of-vermont,University of Vermont,United States,https://vermontcomplexsystems.org/,2,master;phd,1
+university-of-virginia,University of Virginia,United States,https://virginia.edu/,51,master;phd,15
+university-of-washington,University of Washington,United States,https://washington.edu/,100,master;phd,17
+university-of-wisconsin-milwaukee,University of Wisconsin Milwaukee,United States,https://uwm.edu/,1,master,0
+university-of-wisconsin-madison,University of Wisconsin-Madison,United States,https://wisc.edu/,450,master;mba;phd,36
+vanderbilt-university,Vanderbilt University,United States,https://vanderbilt.edu/,43,master;phd,14
+villanova-university,Villanova University,United States,https://villanova.edu/,12,master;phd,5
+virginia-commonwealth-university,Virginia Commonwealth University,United States,https://vcu.edu/,7,master;phd,2
+virginia-polytechnic-institute-and-state-university,Virginia Polytechnic Institute and State University,United States,https://vt.edu/,38,master;phd,11
+wake-forest-university,Wake Forest University,United States,https://wfu.edu/,13,master;phd,6
+washington-state-university,Washington State University,United States,https://wsu.edu/,6,master;phd,4
+washington-university-in-st-louis,Washington University in St. Louis,United States,https://wustl.edu/,123,bachelor;master;phd,23
+wayne-state-university,Wayne State University,United States,https://wayne.edu/,4,master;phd,2
+william-mary,William & Mary,United States,https://wm.edu/,4,master,3
+williams-college,Williams College,United States,https://williams.edu/,1,master,0
+worcester-polytechnic-institute,Worcester Polytechnic Institute,United States,https://wpi.edu/,37,master;phd,11
+yale-university,Yale University,United States,https://yale.edu/,66,master;phd,13
+yeshiva-university,Yeshiva University,United States,https://yu.edu/,26,bachelor;master;mba;phd,5

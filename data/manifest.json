@@ -1,0 +1,33 @@
+{
+ "snapshot": "2026-12-14",
+ "generated_from": "programs_official_urls_20260825.csv",
+ "row_counts": {
+  "programs": 12624,
+  "with_requirements": 2384,
+  "schools": 242
+ },
+ "by_country": {
+  "programs": {
+   "United States": 8348,
+   "United Kingdom": 3211,
+   "Canada": 488,
+   "Hong Kong SAR, China": 226,
+   "Australia": 115,
+   "Singapore": 115,
+   "New Zealand": 106,
+   "Macao SAR, China": 3,
+   "Netherlands": 3,
+   "Sweden": 3,
+   "Belgium": 2,
+   "Switzerland": 2,
+   "Germany": 1,
+   "Japan": 1
+  }
+ },
+ "degree_levels": {
+  "master": 9055,
+  "phd": 3400,
+  "mba": 158,
+  "bachelor": 11
+ }
+}
