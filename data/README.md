@@ -19,7 +19,7 @@ An open sample of graduate program listings plus the application requirements Ad
 | [`admitigo-programs-sample.json`](admitigo-programs-sample.json) | 12,624 | same rows as JSON |
 | [`admitigo-program-requirements.csv`](admitigo-program-requirements.csv) | 2,384 | the same programs joined to raw requirement text |
 | [`admitigo-schools.csv`](admitigo-schools.csv) | 242 | one row per institution: website, program count, degree levels, topic count |
-| [`link-check.json`](link-check.json) | 12,624 URLs | HTTP status and outcome for every URL |
+| [`link-check.json`](link-check.json) | 11,900 distinct URLs | HTTP status and outcome for every URL |
 | [`manifest.json`](manifest.json) | — | snapshot label, row counts, per-country totals |
 | [`../tools/admitigo_data.py`](../tools/admitigo_data.py) | — | query and parse the above, standard library only |
 
@@ -143,7 +143,7 @@ Not in this dataset, on purpose:
 
 ## Contributing
 
-Wrong link, wrong requirement, a school we missed? [Open an issue](../../issues) with the row and the correct value.
+Wrong link, wrong requirement, a school we missed? [Open an issue](https://github.com/YunxuanSheng/admitigo-open-data/issues) with the row and the correct value.
 
 If you open a pull request against the data, run `python3 tools/data_audit.py audit` and
 `python3 -m pytest tools/tests -q` first. CI runs both, so a passing local run means a passing
@@ -151,4 +151,4 @@ build.
 
 ## License
 
-Data files: [CC BY 4.0](LICENSE) — attribution "Admitigo, github.com/YunxuanSheng/admitigo-showcase". The license covers this compilation and its annotations, not the third-party pages linked from it. Code in `tools/`: MIT.
+Data files: [CC BY 4.0](LICENSE) — attribution "Admitigo, github.com/YunxuanSheng/admitigo-open-data". The license covers this compilation and its annotations, not the third-party pages linked from it. Code in `tools/`: MIT.

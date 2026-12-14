@@ -34,7 +34,7 @@ def default_ssl_context():
 
 SSL_CONTEXT = default_ssl_context()
 
-USER_AGENT = "Mozilla/5.0 (compatible; admitigo-open-data-check/1.0; +https://github.com/YunxuanSheng/admitigo-showcase)"
+USER_AGENT = "Mozilla/5.0 (compatible; admitigo-open-data-check/1.0; +https://github.com/YunxuanSheng/admitigo-open-data)"
 TIMEOUT = 20
 
 

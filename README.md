@@ -1,25 +1,28 @@
-# Admitigo
+# Admitigo Open Data
 
-**AI-assisted study-abroad application workspace and Chrome extension · Product case study**
+**Graduate program dataset with deadlines, English test minimums and GRE policy, plus a zero-dependency toolkit to query, audit and re-verify it. From the builder of [Admitigo](https://www.admitigo.com/), an AI study-abroad application workspace.**
 
-[![Website](https://img.shields.io/badge/Website-admitigo.com-blue)](https://www.admitigo.com/)
-[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Install-green?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/admitigo-application-assi/dpbgghbehofagmncaclgaboebdcogioj)
-[![Built with](https://img.shields.io/badge/Built%20with-Next.js%20%C2%B7%20TypeScript%20%C2%B7%20Prisma-black)](ENGINEERING.md)
+[![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-blue)](data/LICENSE)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-green)](tools/LICENSE)
+[![data audit](https://github.com/YunxuanSheng/admitigo-open-data/actions/workflows/data-audit.yml/badge.svg)](https://github.com/YunxuanSheng/admitigo-open-data/actions/workflows/data-audit.yml)
+[![Python 3.8+ stdlib only](https://img.shields.io/badge/python-3.8%2B%20stdlib%20only-informational)](tools/README.md)
 
-Admitigo keeps school research, profile details, essays, and deadlines in one place, and its Chrome extension helps fill repetitive application forms while the applicant stays in control of submission.
+| What is here | |
+|---|---|
+| **Dataset** | 12,624 graduate programs · 242 institutions · 14 countries and regions; 2,384 with extracted requirements → [data/](data/README.md) |
+| **Toolkit** | query and parse (`admitigo_data.py`), audit and diff (`data_audit.py`), link re-check (`verify_links.py`) → [tools/](tools/README.md) |
+| **Product** | the application workspace and Chrome extension this data powers → [below](#the-product-behind-the-data) |
 
-[Visit the product](https://www.admitigo.com/) · [Open dataset](data/README.md) · [Toolkit](tools/README.md) · [About the builder](https://github.com/YunxuanSheng) · [Engineering note](ENGINEERING.md)
+> **中文简介：** 留学研究生项目开放数据集：12,624 个项目、242 所学校，其中 2,384 个附带从官网整理的申请截止日期、托福/雅思最低分和 GRE/GMAT 要求。附一套零依赖的 Python 工具，可以查询、解析、巡检数据，并重新校验所有链接，方便拿到数据后自己维护和迭代。数据来自 Admitigo（AI 留学申请工作台 + 网申填表 Chrome 插件），产品源码不公开。
 
-> **中文简介：** Admitigo 是一个面向留学申请的 AI 辅助工作台，把选校调研、个人背景、文书和截止日期放在一起；配套 Chrome 插件可识别网申页面字段、建议匹配信息，由申请人确认后填写，提交始终由本人完成。本仓库为产品案例文档，应用源码不公开。
+If this is useful to you, a star helps other applicants find it.
 
-If this case study is useful to you, a star helps others find it.
-
-## Open dataset and toolkit
+## Quick start
 
 **12,624 graduate programs · 242 institutions · 14 countries and regions.** Each row links to the institution's own program page. For 2,384 of them the dataset also carries the deadline, English test minimum, and GRE/GMAT policy we extracted from those pages — the fields public university datasets usually leave as free text.
 
 ```bash
-git clone https://github.com/YunxuanSheng/admitigo-showcase.git && cd admitigo-showcase
+git clone https://github.com/YunxuanSheng/admitigo-open-data.git && cd admitigo-open-data
 python3 tools/admitigo_data.py stats
 python3 tools/admitigo_data.py requirements --country "United States" --field cs
 ```
@@ -44,15 +47,19 @@ python3 tools/data_audit.py diff --old before.csv --new after.csv   # what moved
 
 [**Dataset and column reference →**](data/README.md) · [Toolkit docs](tools/README.md) · [CSV](data/admitigo-programs-sample.csv) · [requirements CSV](data/admitigo-program-requirements.csv)
 
-CC BY 4.0 for the data, MIT for the code. No rankings, no admission statistics, no tuition, no applicant data. 开放数据：12,624 个留学研究生项目 + 截止日期/语言要求/GRE 要求，附一个零依赖的查询与解析工具。
+No rankings, no admission statistics, no tuition, no applicant data.
 
-## Screenshots and walkthrough
+## The product behind the data
+
+Admitigo keeps school research, profile details, essays, and deadlines in one place, and its Chrome extension helps fill repetitive application forms while the applicant stays in control of submission. [Visit the product](https://www.admitigo.com/) · [Visual walkthrough](DEMO.md) · [Engineering note](ENGINEERING.md)
+
+### Screenshots and walkthrough
 
 ![Product interface](assets/admitigo-home.jpg)
 
 *Captured December 11, 2026. See the walkthrough for scope and context.*
 
-## Published Chrome extension
+### Published Chrome extension
 
 [Install Admitigo Application Assistant](https://chromewebstore.google.com/detail/admitigo-application-assi/dpbgghbehofagmncaclgaboebdcogioj)
 
@@ -62,13 +69,13 @@ The extension scans application-page fields, suggests matching profile informati
 
 *Existing product promotional artwork; interface details may differ from the current release. Platform logos in the artwork do not imply endorsement or verified compatibility with every application flow.*
 
-## The problem
+### The problem
 
 A graduate application is not one task. It is school research, checking whether a program wants the GRE, tracking four different deadline rounds, keeping a profile consistent across a dozen portals, and rewriting the same essay for a different prompt. Each of those lives somewhere else: a spreadsheet, a bookmark folder, a notes app, a PDF, and the applicant's memory.
 
 The result is predictable. A deadline gets missed because it was on a page nobody reopened. A form gets filled with a version of the profile from three months ago. A shortlist gets built on rankings rather than on whether the requirements are actually reachable.
 
-## What Admitigo does
+### What Admitigo does
 
 Four surfaces around one shared application context:
 
@@ -81,7 +88,7 @@ Four surfaces around one shared application context:
 
 The connecting idea is that the same facts — your GPA, your test scores, a program's deadline — should be entered once and reused everywhere, instead of retyped per portal.
 
-## Product workflow
+### Product workflow
 
 1. Organize a student's background and application context.
 2. Explore university options and build an application plan.
@@ -90,17 +97,17 @@ The connecting idea is that the same facts — your GPA, your test scores, a pro
 
 The product requires an account for its application workspace. AI-generated suggestions require user judgment; they are not admissions guarantees.
 
-## My role
+### My role
 
 Founder and full-stack developer, working alone. That covers the product workflows, the frontend, the application services, AI integration, deployment, authentication, usage accounting, and paying for the infrastructure out of pocket. I build with AI coding tools and take responsibility for reviewing and validating what lands — the [dataset toolkit](tools/README.md) in this repository is the same code style applied to something you can read and run.
 
-## Where the dataset fits
+### Where the dataset fits
 
-The requirement fields in the [open dataset](#open-dataset-and-toolkit) are the same facts the product runs on. They come from reading institutional program pages and extracting what each one says about deadlines, English tests, and GRE policy — the part of the research that is tedious, repetitive, and easy to get wrong. Research without that layer is a list of school names. With it, a shortlist becomes a plan you can actually execute.
+The requirement fields in the [open dataset](#quick-start) are the same facts the product runs on. They come from reading institutional program pages and extracting what each one says about deadlines, English tests, and GRE policy — the part of the research that is tedious, repetitive, and easy to get wrong. Research without that layer is a list of school names. With it, a shortlist becomes a plan you can actually execute.
 
 Extraction is imperfect by design: the raw text ships next to the parsed values so you can see what the parser read. The same honesty applies inside the product.
 
-## Engineering overview
+### Engineering overview
 
 ```mermaid
 flowchart LR
@@ -113,7 +120,7 @@ flowchart LR
 
 The private application uses TypeScript, React, Next.js, Prisma, and PostgreSQL. Supporting work includes authentication, AI usage accounting, payment integrations, and automated release workflows.
 
-## Decisions and tradeoffs
+### Decisions and tradeoffs
 
 - **Workflow context:** school research, planning, and writing share application context so that users can move between related tasks.
 - **AI as assistance:** generated text remains editable and should be checked against the student's actual experience and university requirements.
@@ -121,9 +128,9 @@ The private application uses TypeScript, React, Next.js, Prisma, and PostgreSQL.
 - **Data as the hard part:** the interface is the visible work, but the extraction layer is what makes it useful. That is why the dataset and its parser are open and the surrounding app is not.
 - **Private implementation:** this repository documents the product without distributing application source, customer information, or infrastructure configuration.
 
-## Evidence and current limits
+### Evidence and current limits
 
-The live product is linked above. This case study was prepared from the private repository and project records in December 2026. It describes implemented product areas, not a claim that every workflow has been independently audited. No user-count, revenue, admissions-outcome, or performance claims are made here.
+The live product is linked above. This section was prepared from the private repository and project records in December 2026. It describes implemented product areas, not a claim that every workflow has been independently audited. No user-count, revenue, admissions-outcome, or performance claims are made here.
 
 What you can verify here without an account: the live site, the Chrome Web Store listing, the open dataset with its link report, and the toolkit with its test suite. `python3 -m pytest tools/tests -q` runs offline.
 
@@ -131,7 +138,7 @@ A real form-filling demonstration with fictional applicant data remains future w
 
 ## Contributing
 
-Wrong link, wrong requirement, a school we missed? [Open an issue](https://github.com/YunxuanSheng/admitigo-showcase/issues) with the row and the correct value.
+Wrong link, wrong requirement, a school we missed? [Open an issue](https://github.com/YunxuanSheng/admitigo-open-data/issues) with the row and the correct value.
 
 Pull requests touching `data/` or `tools/` run the unit tests and the data audit on every push ([`.github/workflows/data-audit.yml`](.github/workflows/data-audit.yml)). Run these two locally and CI will pass:
 
